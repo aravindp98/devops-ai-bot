@@ -1,0 +1,28 @@
+# AI DevOps Agent - Default Configuration
+# Override these in .env file or environment variables
+
+# NVIDIA API Configuration
+nvidia_api_url: "https://integrate.api.nvidia.com/v1/chat/completions"
+nvidia_model: "meta/llama-3.1-70b-instruct"
+
+# Logging
+log_level: "INFO"
+log_file: "logs/agent.log"
+
+# Memory and Storage
+memory_dir: "memory"
+max_memory_entries: 1000
+
+# AI Model Parameters
+max_tokens: 2000
+temperature: 0.7
+top_p: 0.9
+
+# Feature Flags
+enable_shell_tools: true
+enable_github_tools: true
+enable_file_reader: true
+
+# Team Configuration
+team_name: "DevOps Team"
+environment: "development"  # development, team, production
